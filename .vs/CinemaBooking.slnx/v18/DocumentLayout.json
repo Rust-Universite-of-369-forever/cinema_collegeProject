@@ -1,0 +1,833 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\controllers\\tmdbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\controllers\\tmdbcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\controllers\\sessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\controllers\\sessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\sessionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\bookingconfirmationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\bookingconfirmationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\controllers\\venuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\createsessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\createsessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\services\\tmdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\services\\tmdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\bookingseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\bookingseat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\bookingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\bookingconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\data\\cinemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\data\\cinemadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\controllers\\eventscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Rustem\\AppData\\Local\\Temp\\276bc131-2fde-49cf-8e1f-d7946573b08f_CinemaBooking_catalog_patch.zip.08f\\backend\\Controllers\\VenuesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Rustem\\AppData\\Local\\Temp\\b022e21e-2bb6-4248-9ee4-88eb1689e92f_CinemaBooking_catalog_patch.zip.92f\\backend\\DTO\\EventListDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\venue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\eventlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\eventlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\cinemabooking.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\cinemabooking.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\migrations\\20261221065717_fixbookingseatsmax5trigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\migrations\\20261221065717_fixbookingseatsmax5trigger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\migrations\\20261221051205_addtmdbidtoevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\migrations\\20261221051205_addtmdbidtoevents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\seatdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\venueconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\venueconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\createeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\pass_of_admin.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\pass_of_admin.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\updatesessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\updatesessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\sessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\sessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\updateeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\updateeventdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\seat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\eventdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\eventdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\createbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\cancelbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\cancelbookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\dto\\bookinglistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\dto\\bookinglistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\models\\hall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\models\\hall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\bookingseatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\bookingseatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\seatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\seatconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\hallconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\hallconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\eventconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\eventconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|c:\\users\\rustem\\source\\repos\\cinemabooking\\cinemabooking\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CD5BCFB6-BDB0-4002-8D61-A5215A945DF3}|CinemaBooking\\CinemaBooking.csproj|solutionrelative:cinemabooking\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 130,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EventListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\AppData\\Local\\Temp\\b022e21e-2bb6-4248-9ee4-88eb1689e92f_CinemaBooking_catalog_patch.zip.92f\\backend\\DTO\\EventListDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\b022e21e-2bb6-4248-9ee4-88eb1689e92f_CinemaBooking_catalog_patch.zip.92f\\backend\\DTO\\EventListDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\AppData\\Local\\Temp\\b022e21e-2bb6-4248-9ee4-88eb1689e92f_CinemaBooking_catalog_patch.zip.92f\\backend\\DTO\\EventListDto.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\b022e21e-2bb6-4248-9ee4-88eb1689e92f_CinemaBooking_catalog_patch.zip.92f\\backend\\DTO\\EventListDto.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:57:22.986Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VenuesController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\AppData\\Local\\Temp\\276bc131-2fde-49cf-8e1f-d7946573b08f_CinemaBooking_catalog_patch.zip.08f\\backend\\Controllers\\VenuesController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\276bc131-2fde-49cf-8e1f-d7946573b08f_CinemaBooking_catalog_patch.zip.08f\\backend\\Controllers\\VenuesController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\AppData\\Local\\Temp\\276bc131-2fde-49cf-8e1f-d7946573b08f_CinemaBooking_catalog_patch.zip.08f\\backend\\Controllers\\VenuesController.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\276bc131-2fde-49cf-8e1f-d7946573b08f_CinemaBooking_catalog_patch.zip.08f\\backend\\Controllers\\VenuesController.cs [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:55:19.888Z",
+              "EditorCaption": " [\u0422\u043E\u043B\u044C\u043A\u043E \u0447\u0442\u0435\u043D\u0438\u0435]",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VenuesController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\VenuesController.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Controllers\\VenuesController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\VenuesController.cs",
+              "RelativeToolTip": "CinemaBooking\\Controllers\\VenuesController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T05:55:13.079Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20261221065717_FixBookingSeatsMax5Trigger.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Migrations\\20261221065717_FixBookingSeatsMax5Trigger.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Migrations\\20261221065717_FixBookingSeatsMax5Trigger.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Migrations\\20261221065717_FixBookingSeatsMax5Trigger.cs",
+              "RelativeToolTip": "CinemaBooking\\Migrations\\20261221065717_FixBookingSeatsMax5Trigger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T06:57:44.261Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CinemaBooking.http",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\CinemaBooking.http",
+              "RelativeDocumentMoniker": "CinemaBooking\\CinemaBooking.http",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\CinemaBooking.http",
+              "RelativeToolTip": "CinemaBooking\\CinemaBooking.http",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwDAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-12-21T05:41:27.886Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20261221051205_AddTmdbIdToEvents.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Migrations\\20261221051205_AddTmdbIdToEvents.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Migrations\\20261221051205_AddTmdbIdToEvents.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Migrations\\20261221051205_AddTmdbIdToEvents.cs",
+              "RelativeToolTip": "CinemaBooking\\Migrations\\20261221051205_AddTmdbIdToEvents.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T05:15:48.988Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TmdbController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\TmdbController.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Controllers\\TmdbController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\TmdbController.cs",
+              "RelativeToolTip": "CinemaBooking\\Controllers\\TmdbController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAlwHUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:05:31.904Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TmdbService.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Services\\TmdbService.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Services\\TmdbService.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Services\\TmdbService.cs",
+              "RelativeToolTip": "CinemaBooking\\Services\\TmdbService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T13:02:36.126Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\libman.json",
+              "RelativeDocumentMoniker": "CinemaBooking\\libman.json",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\libman.json",
+              "RelativeToolTip": "CinemaBooking\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-20T12:56:39.173Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UpdateSessionDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\UpdateSessionDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\UpdateSessionDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\UpdateSessionDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\UpdateSessionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:23:00.685Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateSessionDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CreateSessionDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\CreateSessionDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CreateSessionDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\CreateSessionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:22:37.429Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UpdateEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\UpdateEventDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\UpdateEventDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\UpdateEventDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\UpdateEventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:13:12.08Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "CreateEventDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CreateEventDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\CreateEventDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CreateEventDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\CreateEventDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:12:43.087Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Pass_Of_Admin.txt",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Pass_Of_Admin.txt",
+              "RelativeDocumentMoniker": "CinemaBooking\\Pass_Of_Admin.txt",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Pass_Of_Admin.txt",
+              "RelativeToolTip": "CinemaBooking\\Pass_Of_Admin.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-18T06:25:29.62Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CinemaBooking\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:18:23.491Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:15:38.851Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Services\\JwtTokenService.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "CinemaBooking\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T06:15:04.36Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BookingListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\BookingListDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\BookingListDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\BookingListDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\BookingListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:39:21.992Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CancelBookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CancelBookingDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\CancelBookingDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CancelBookingDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\CancelBookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:35:51.739Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "CinemaBooking\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAFIBAAAAAAAAAAAQwHkBAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:24:08.922Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookingConfirmationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\BookingConfirmationDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\BookingConfirmationDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\BookingConfirmationDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\BookingConfirmationDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:23:11.132Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CreateBookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CreateBookingDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\CreateBookingDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\CreateBookingDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\CreateBookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:21:17.866Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SessionsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\SessionsController.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Controllers\\SessionsController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\SessionsController.cs",
+              "RelativeToolTip": "CinemaBooking\\Controllers\\SessionsController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwFcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:19:54.001Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SeatDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\SeatDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\SeatDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\SeatDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\SeatDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:18:59.218Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "SessionDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\SessionDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\SessionDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\SessionDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\SessionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T13:11:29.035Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EventDetailsDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\EventDetailsDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\EventDetailsDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\EventDetailsDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\EventDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:59:11.178Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventsController.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\EventsController.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Controllers\\EventsController.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Controllers\\EventsController.cs",
+              "RelativeToolTip": "CinemaBooking\\Controllers\\EventsController.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAwMgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:25:51.136Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EventListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\EventListDto.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\DTO\\EventListDto.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\DTO\\EventListDto.cs",
+              "RelativeToolTip": "CinemaBooking\\DTO\\EventListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T12:21:45.924Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BookingSeatConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\BookingSeatConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\BookingSeatConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\BookingSeatConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\BookingSeatConfiguration.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:14:08.565Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookingConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\BookingConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\BookingConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\BookingConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\BookingConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:13:59.06Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SessionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\SessionConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\SessionConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\SessionConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\SessionConfiguration.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:13:50.028Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SeatConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\SeatConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\SeatConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\SeatConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\SeatConfiguration.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:13:40.635Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "HallConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\HallConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\HallConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\HallConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\HallConfiguration.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:13:30.448Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "EventConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\EventConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\EventConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\EventConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\EventConfiguration.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:13:20.133Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "VenueConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\VenueConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\VenueConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\VenueConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\VenueConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:13:07.333Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "CinemaBooking\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T11:12:38.555Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingSeat.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\BookingSeat.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\BookingSeat.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\BookingSeat.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\BookingSeat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:52:27.21Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Booking.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\Booking.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA4wBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:52:17.494Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Session.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\Session.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Session.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\Session.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:52:08.599Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Seat.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Seat.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\Seat.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Seat.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\Seat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:51:56.651Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Hall.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Hall.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\Hall.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Hall.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\Hall.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:51:41.417Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Event.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\Event.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA9wBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:51:33.343Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Venue.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Venue.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\Venue.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\Venue.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\Venue.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:51:22.815Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Models\\User.cs",
+              "RelativeToolTip": "CinemaBooking\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:51:11.144Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Program.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Program.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Program.cs",
+              "RelativeToolTip": "CinemaBooking\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:06:41.539Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\appsettings.json",
+              "RelativeDocumentMoniker": "CinemaBooking\\appsettings.json",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\appsettings.json",
+              "RelativeToolTip": "CinemaBooking\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-17T10:06:09.638Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CinemaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Data\\CinemaDbContext.cs",
+              "RelativeDocumentMoniker": "CinemaBooking\\Data\\CinemaDbContext.cs",
+              "ToolTip": "C:\\Users\\Rustem\\source\\repos\\CinemaBooking\\CinemaBooking\\Data\\CinemaDbContext.cs",
+              "RelativeToolTip": "CinemaBooking\\Data\\CinemaDbContext.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwCEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T10:05:26.756Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

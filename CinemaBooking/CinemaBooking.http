@@ -1,0 +1,49 @@
+@host = https://localhost:7175
+
+### 1. Авторизация
+# @name login
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "Pass_Of_Admin"
+}
+
+### 2. Импорт фильма из TMDB
+POST {{host}}/api/tmdb/import
+Authorization: Bearer {{login.response.body.$.token}}
+Content-Type: application/json
+
+{
+  "tmdbId": 1003596,
+  "venueId": 1
+}
+
+### Получить места сеанса
+GET https://localhost:7175/api/sessions/1/seats
+
+### Создание сеанса
+POST https://localhost:7175/api/sessions
+Content-Type: application/json
+Authorization: Bearer {{login.response.body.$.token}}
+
+{
+  "eventId": 4,
+  "hallId": 1,
+  "startTime": "2027-01-15T18:30:00"
+}
+
+### Получить места сеанса
+GET https://localhost:7175/api/sessions/2/seats
+
+POST https://localhost:7175/api/bookings
+Content-Type: application/json
+
+{
+  "sessionId": 1,
+  "seatIds": [1, 2, 3, 4, 5, 6],
+  "customerName": "Test",
+  "email": "test@test.com",
+  "phone": "123456789"
+}
